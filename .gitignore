@@ -1,0 +1,14 @@
+# Python derleme artıkları
+__pycache__/
+*.pyc
+
+# Geçici editör dosyaları
+*~
+*.swp
+*.swo
+.vscode/
+
+# Yanlışlıkla oluşursa diye build klasörleri
+build/
+downloads/
+sstate-cache/
